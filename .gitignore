@@ -1,0 +1,32 @@
+# Environment — NEVER commit API keys
+.env
+*.env
+
+# Vector databases (large binary files — regenerate locally)
+**/vector_db/
+**/chroma/
+**/chroma_bge/
+**/rag_project/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints and local state
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Personal data files — never commit your resume or personal docs
+*.docx
+*.pdf
+**/data/
+
+# Pipeline output CSVs (contain personal scoring/profile data)
+*.csv
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
